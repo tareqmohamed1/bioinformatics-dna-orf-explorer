@@ -37,7 +37,7 @@ Then choose from the menu:
 2. **Find ORFs in a FASTA file** - press Enter twice to use the sample
    file `data/sample.fasta` and the default minimum ORF length (12 bases).
 3. **Reverse complement** of a sequence.
-0. Exit.
+- Choose **0** to exit.
 
 Results are saved in `results/orfs.csv` and `results/proteins.fasta`.
 
