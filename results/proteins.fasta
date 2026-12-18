@@ -1,0 +1,10 @@
+>lab_example_orf1 strand=+ frame=1 4-15
+MEF
+>forward_gene_orf1 strand=+ frame=1 4-33
+MAAAAAAAA
+>reverse_gene_orf1 strand=- frame=1 4-33
+MFFFFFFFF
+>overlap_gene_orf1 strand=+ frame=1 1-30
+MMAAAAAAA
+>overlap_gene_orf2 strand=+ frame=1 4-30
+MAAAAAAA

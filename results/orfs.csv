@@ -1,0 +1,6 @@
+record,orf,strand,frame,start,end,length_bp,protein_aa,protein
+lab_example,1,+,1,4,15,12,3,MEF
+forward_gene,1,+,1,4,33,30,9,MAAAAAAAA
+reverse_gene,1,-,1,4,33,30,9,MFFFFFFFF
+overlap_gene,1,+,1,1,30,30,9,MMAAAAAAA
+overlap_gene,2,+,1,4,30,27,8,MAAAAAAA

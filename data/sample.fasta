@@ -1,0 +1,10 @@
+>lab_example the example from lab 2
+CCCATGGAATTTTAAAGG
+>forward_gene ORF on the forward strand
+CCCATGGCTGCTGCTGCTGCTGCTGCTGCTTAAGGG
+>reverse_gene ORF on the reverse strand
+AAATTAAAAAAAAAAAAAAAAAAAAAAAAACATCCC
+>overlap_gene two ATG start codons, one stop codon
+ATGATGGCTGCTGCTGCTGCTGCTGCTTAA
+>no_orf no complete ORF here
+GCTGCTGCTGCTGCTGCTGCTGCTGCTGCT
